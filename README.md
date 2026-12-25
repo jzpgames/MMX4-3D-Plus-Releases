@@ -24,7 +24,7 @@ You need **all five**:
 
 ## Step 1. Download
 
-### ➡️ [Download MMX4-3D-PLUS-1.0.1.zip](https://github.com/jzpgames/MMX4-3D-Plus-Releases/releases/download/v1.0.1/MMX4-3D-PLUS-1.0.1.zip)
+### ➡️ [Download MMX4-3D-PLUS-1.0.2.zip](https://github.com/jzpgames/MMX4-3D-Plus-Releases/releases/download/v1.0.2/MMX4-3D-PLUS-1.0.2.zip)
 
 Right-click the zip > **Extract All** > type `C:\X4` > **Extract**.
 
@@ -94,7 +94,7 @@ Open the **Homebrew Launcher** > `mmx4` > **`x4-runtime-3d.3dsx`**.
 | *This file is not the disc the port uses* | Your `.bin` is another version or a bad copy. It must be the USA disc in one file. |
 | *Windows could not start WSL* | Restart the PC. Still the same? Turn on **virtualization** (Intel VT-x or AMD SVM) in the BIOS. |
 | The console cannot open the QR link | Same WiFi for both, keep the black window open, and allow the firewall. |
-| It closes when it starts | Check that your console is a **New** model and that all the files above are on the SD card. |
+| It closes when it starts | Using 1.0.1? Its HOME Menu icon closes at start: **update to 1.0.2**. Otherwise check that your console is a **New** model and that all the files above are on the SD card. |
 | The game cannot find the disc | The file must be named exactly `52-m3g-x-4.bin`. |
 
 Still stuck? [Open an issue](https://github.com/jzpgames/MMX4-3D-Plus-Releases/issues) and attach a photo and one of these files: `registro.txt` (in `MY GAME - MI JUEGO`) if the PC part failed, or `3ds/mmx4/runtime.log` (on the SD card) if the console part failed. **Never attach your disc.**
@@ -103,7 +103,7 @@ Still stuck? [Open an issue](https://github.com/jzpgames/MMX4-3D-Plus-Releases/i
 
 **Why isn't there a .3dsx or .cia to download?** Because it would contain Capcom's game. The tool makes yours from your own disc.
 
-**How do I update?** Download the new version and repeat the steps. Your saves, options, pictures and music are kept.
+**How do I update?** Download the new version and repeat the steps. If you did not use `3 FREE SPACE`, step 2 now takes only a few minutes. Your saves, options, pictures and music are kept.
 
 **It used a lot of space on my PC.** When you are done, double-click `3 FREE SPACE - LIBERAR ESPACIO`. Your game is not deleted.
 

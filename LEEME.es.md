@@ -24,7 +24,7 @@ Necesitas **las cinco cosas**:
 
 ## Paso 1. Descarga
 
-### ➡️ [Descargar MMX4-3D-PLUS-1.0.1.zip](https://github.com/jzpgames/MMX4-3D-Plus-Releases/releases/download/v1.0.1/MMX4-3D-PLUS-1.0.1.zip)
+### ➡️ [Descargar MMX4-3D-PLUS-1.0.2.zip](https://github.com/jzpgames/MMX4-3D-Plus-Releases/releases/download/v1.0.2/MMX4-3D-PLUS-1.0.2.zip)
 
 Clic derecho sobre el zip > **Extraer todo** > escribe `C:\X4` > **Extraer**.
 
@@ -94,7 +94,7 @@ Abre **Homebrew Launcher** > `mmx4` > **`x4-runtime-3d.3dsx`**.
 | *Este archivo no es el disco que usa el port* | Tu `.bin` es de otra versión o es una mala copia. Tiene que ser el disco USA en un solo archivo. |
 | *Windows no pudo iniciar WSL* | Reinicia el PC. ¿Sigue igual? Activa la **virtualización** (Intel VT-x o AMD SVM) en la BIOS. |
 | La consola no abre el enlace del QR | Los dos en la misma WiFi, deja abierta la ventana negra y permite el firewall. |
-| Se cierra al abrir | Revisa que tu consola sea un modelo **New** y que estén todos los archivos de arriba en la SD. |
+| Se cierra al abrir | ¿Usas la 1.0.1? Su icono del menú HOME se cierra al abrir: **actualiza a la 1.0.2**. Si no, revisa que tu consola sea un modelo **New** y que estén todos los archivos de arriba en la SD. |
 | El juego no encuentra el disco | El archivo debe llamarse exactamente `52-m3g-x-4.bin`. |
 
 ¿Sigue sin funcionar? [Abre un issue](https://github.com/jzpgames/MMX4-3D-Plus-Releases/issues) y adjunta una foto y uno de estos archivos: `registro.txt` (en `MY GAME - MI JUEGO`) si falló en el PC, o `3ds/mmx4/runtime.log` (en la SD) si falló en la consola. **Nunca adjuntes tu disco.**
@@ -103,7 +103,7 @@ Abre **Homebrew Launcher** > `mmx4` > **`x4-runtime-3d.3dsx`**.
 
 **¿Por qué no hay un .3dsx o un .cia para descargar?** Porque llevaría adentro el juego de Capcom. El programa hace el tuyo desde tu propio disco.
 
-**¿Cómo actualizo?** Descarga la versión nueva y repite los pasos. Tus partidas, opciones, fotos y música se conservan.
+**¿Cómo actualizo?** Descarga la versión nueva y repite los pasos. Si no usaste `3 FREE SPACE`, el paso 2 tarda ahora solo unos minutos. Tus partidas, opciones, fotos y música se conservan.
 
 **Ocupó mucho espacio en mi PC.** Cuando termines, haz doble clic en `3 FREE SPACE - LIBERAR ESPACIO`. Tu juego no se borra.
 
