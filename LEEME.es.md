@@ -24,7 +24,7 @@ Necesitas **las cinco cosas**:
 
 ## Paso 1. Descarga
 
-### ➡️ [Descargar MMX4-3D-PLUS-1.0.3.zip](https://github.com/jzpgames/MMX4-3D-Plus-Releases/releases/download/v1.0.3/MMX4-3D-PLUS-1.0.3.zip)
+### ➡️ [Descargar MMX4-3D-PLUS-1.0.4.zip](https://github.com/jzpgames/MMX4-3D-Plus-Releases/releases/download/v1.0.4/MMX4-3D-PLUS-1.0.4.zip)
 
 Clic derecho sobre el zip > **Extraer todo** > escribe `C:\X4` > **Extraer**.
 
