@@ -84,7 +84,7 @@ El PC y la consola tienen que estar en la **misma red WiFi**. ¿Sin WiFi? Copia 
 
 Abre **Homebrew Launcher** > `mmx4` > **`x4-runtime-3d.3dsx`**.
 
-**La primera vez tarda más en abrir:** el juego revisa tu disco completo una sola vez.
+⏳ **El primer arranque tarda unos 4 minutos.** El juego revisa tu disco completo, solo una vez. No se ha colgado: no apagues la consola.
 
 ## Algo salió mal
 
@@ -95,6 +95,8 @@ Abre **Homebrew Launcher** > `mmx4` > **`x4-runtime-3d.3dsx`**.
 | *Windows no pudo iniciar WSL* | Reinicia el PC. ¿Sigue igual? Activa la **virtualización** (Intel VT-x o AMD SVM) en la BIOS. |
 | La consola no abre el enlace del QR | Los dos en la misma WiFi, deja abierta la ventana negra y permite el firewall. |
 | Se cierra al abrir | ¿Usas la 1.0.1? Su icono del menú HOME se cierra al abrir: **actualiza a la 1.0.2**. Si no, revisa que tu consola sea un modelo **New** y que estén todos los archivos de arriba en la SD. |
+| Parece colgado la primera vez | Espera unos 4 minutos: está revisando tu disco. Solo pasa una vez. |
+| Va lento todo el tiempo | Hace falta una **New** 3DS / New 2DS XL real. Los emuladores y los modelos antiguos no son compatibles. El juego ya activa por sí solo la velocidad alta del procesador. |
 | El juego no encuentra el disco | El archivo debe llamarse exactamente `52-m3g-x-4.bin`. |
 
 ¿Sigue sin funcionar? [Abre un issue](https://github.com/jzpgames/MMX4-3D-Plus-Releases/issues) y adjunta una foto y uno de estos archivos: `registro.txt` (en `MY GAME - MI JUEGO`) si falló en el PC, o `3ds/mmx4/runtime.log` (en la SD) si falló en la consola. **Nunca adjuntes tu disco.**

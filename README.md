@@ -84,7 +84,7 @@ The PC and the console must be on the **same WiFi**. No WiFi? Copy `mmx4.cia` fr
 
 Open the **Homebrew Launcher** > `mmx4` > **`x4-runtime-3d.3dsx`**.
 
-**The first start is slower:** the game checks your whole disc once.
+⏳ **The first start takes about 4 minutes.** The game checks your whole disc, only once. It has not frozen: do not turn the console off.
 
 ## Something is wrong
 
@@ -95,6 +95,8 @@ Open the **Homebrew Launcher** > `mmx4` > **`x4-runtime-3d.3dsx`**.
 | *Windows could not start WSL* | Restart the PC. Still the same? Turn on **virtualization** (Intel VT-x or AMD SVM) in the BIOS. |
 | The console cannot open the QR link | Same WiFi for both, keep the black window open, and allow the firewall. |
 | It closes when it starts | Using 1.0.1? Its HOME Menu icon closes at start: **update to 1.0.2**. Otherwise check that your console is a **New** model and that all the files above are on the SD card. |
+| It looks frozen the first time | Wait about 4 minutes: it is checking your disc. It only happens once. |
+| It runs slowly all the time | You need a real **New** 3DS / New 2DS XL. Emulators and old models are not supported. The game already sets the faster CPU speed by itself. |
 | The game cannot find the disc | The file must be named exactly `52-m3g-x-4.bin`. |
 
 Still stuck? [Open an issue](https://github.com/jzpgames/MMX4-3D-Plus-Releases/issues) and attach a photo and one of these files: `registro.txt` (in `MY GAME - MI JUEGO`) if the PC part failed, or `3ds/mmx4/runtime.log` (on the SD card) if the console part failed. **Never attach your disc.**
