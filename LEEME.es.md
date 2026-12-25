@@ -24,7 +24,7 @@ Necesitas **las cinco cosas**:
 
 ## Paso 1. Descarga
 
-### ➡️ [Descargar MMX4-3D-PLUS-1.0.2.zip](https://github.com/jzpgames/MMX4-3D-Plus-Releases/releases/download/v1.0.2/MMX4-3D-PLUS-1.0.2.zip)
+### ➡️ [Descargar MMX4-3D-PLUS-1.0.3.zip](https://github.com/jzpgames/MMX4-3D-Plus-Releases/releases/download/v1.0.3/MMX4-3D-PLUS-1.0.3.zip)
 
 Clic derecho sobre el zip > **Extraer todo** > escribe `C:\X4` > **Extraer**.
 
@@ -84,7 +84,7 @@ El PC y la consola tienen que estar en la **misma red WiFi**. ¿Sin WiFi? Copia 
 
 Abre **Homebrew Launcher** > `mmx4` > **`x4-runtime-3d.3dsx`**.
 
-⏳ **El primer arranque tarda unos 4 minutos.** El juego revisa tu disco completo, solo una vez. No se ha colgado: no apagues la consola.
+⏳ **Una barra muestra la carga.** Si en el primer arranque tiene que revisar tu disco completo, te dice cuánto falta. Tarda unos minutos y pasa una sola vez.
 
 ## Algo salió mal
 
@@ -95,7 +95,7 @@ Abre **Homebrew Launcher** > `mmx4` > **`x4-runtime-3d.3dsx`**.
 | *Windows no pudo iniciar WSL* | Reinicia el PC. ¿Sigue igual? Activa la **virtualización** (Intel VT-x o AMD SVM) en la BIOS. |
 | La consola no abre el enlace del QR | Los dos en la misma WiFi, deja abierta la ventana negra y permite el firewall. |
 | Se cierra al abrir | ¿Usas la 1.0.1? Su icono del menú HOME se cierra al abrir: **actualiza a la 1.0.2**. Si no, revisa que tu consola sea un modelo **New** y que estén todos los archivos de arriba en la SD. |
-| Parece colgado la primera vez | Espera unos 4 minutos: está revisando tu disco. Solo pasa una vez. |
+| Parece colgado la primera vez | Mira la barra de la pantalla de abajo: está revisando tu disco, solo una vez. En la 1.0.1 y la 1.0.2 no hay barra: espera unos 5 minutos. |
 | Va lento todo el tiempo | Hace falta una **New** 3DS / New 2DS XL real. Los emuladores y los modelos antiguos no son compatibles. El juego ya activa por sí solo la velocidad alta del procesador. |
 | El juego no encuentra el disco | El archivo debe llamarse exactamente `52-m3g-x-4.bin`. |
 
@@ -109,7 +109,7 @@ Abre **Homebrew Launcher** > `mmx4` > **`x4-runtime-3d.3dsx`**.
 
 **Ocupó mucho espacio en mi PC.** Cuando termines, haz doble clic en `3 FREE SPACE - LIBERAR ESPACIO`. Tu juego no se borra.
 
-**¿Se puede jugar en español?** El menú nuevo y los diálogos nuevos sí, y vienen en español. Para cambiarlos a inglés: **Pausa > OPCIONES > IDIOMA DEL MENU**.
+**¿Se puede jugar en español?** El menú nuevo y los diálogos nuevos sí. Salen en español si tu consola está en español, y en inglés en los demás casos. Para cambiarlo: **Pausa > OPCIONES**, primera línea (**OPTIONS** en inglés).
 
 ## Controles
 
@@ -122,6 +122,7 @@ Abre **Homebrew Launcher** > `mmx4` > **`x4-runtime-3d.3dsx`**.
 | **X** | Arma especial |
 | **ZL** / **R** | Cambiar de arma |
 | **START** | Pausa |
+| **ZR** | Sable (solo X de Command Mission): púlsalo 3 veces |
 | **SELECT + START + L + R** | Salir |
 
 Se cambian en **Pausa > Controles**.

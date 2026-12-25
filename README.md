@@ -24,7 +24,7 @@ You need **all five**:
 
 ## Step 1. Download
 
-### ➡️ [Download MMX4-3D-PLUS-1.0.2.zip](https://github.com/jzpgames/MMX4-3D-Plus-Releases/releases/download/v1.0.2/MMX4-3D-PLUS-1.0.2.zip)
+### ➡️ [Download MMX4-3D-PLUS-1.0.3.zip](https://github.com/jzpgames/MMX4-3D-Plus-Releases/releases/download/v1.0.3/MMX4-3D-PLUS-1.0.3.zip)
 
 Right-click the zip > **Extract All** > type `C:\X4` > **Extract**.
 
@@ -84,7 +84,7 @@ The PC and the console must be on the **same WiFi**. No WiFi? Copy `mmx4.cia` fr
 
 Open the **Homebrew Launcher** > `mmx4` > **`x4-runtime-3d.3dsx`**.
 
-⏳ **The first start takes about 4 minutes.** The game checks your whole disc, only once. It has not frozen: do not turn the console off.
+⏳ **A bar shows the loading.** If the first start needs to check your whole disc, it tells you how long is left. That takes a few minutes and only happens once.
 
 ## Something is wrong
 
@@ -95,7 +95,7 @@ Open the **Homebrew Launcher** > `mmx4` > **`x4-runtime-3d.3dsx`**.
 | *Windows could not start WSL* | Restart the PC. Still the same? Turn on **virtualization** (Intel VT-x or AMD SVM) in the BIOS. |
 | The console cannot open the QR link | Same WiFi for both, keep the black window open, and allow the firewall. |
 | It closes when it starts | Using 1.0.1? Its HOME Menu icon closes at start: **update to 1.0.2**. Otherwise check that your console is a **New** model and that all the files above are on the SD card. |
-| It looks frozen the first time | Wait about 4 minutes: it is checking your disc. It only happens once. |
+| It looks frozen the first time | Look at the bar on the bottom screen: it is checking your disc, only once. On 1.0.1 and 1.0.2 there is no bar: wait about 5 minutes. |
 | It runs slowly all the time | You need a real **New** 3DS / New 2DS XL. Emulators and old models are not supported. The game already sets the faster CPU speed by itself. |
 | The game cannot find the disc | The file must be named exactly `52-m3g-x-4.bin`. |
 
@@ -109,7 +109,7 @@ Still stuck? [Open an issue](https://github.com/jzpgames/MMX4-3D-Plus-Releases/i
 
 **It used a lot of space on my PC.** When you are done, double-click `3 FREE SPACE - LIBERAR ESPACIO`. Your game is not deleted.
 
-**The menu is in Spanish. How do I change it to English?** Press **START**, open the **OPCIONES** page, select the first line, **IDIOMA DEL MENU: ESPANOL**, and press **A**. The new dialogue changes too, and it is remembered.
+**What language is the menu in?** The one of your console: Spanish, or English for all the others. To change it: press **START**, open the **OPTIONS** page (**OPCIONES** in Spanish), select the first line and press **A**.
 
 ## Controls
 
@@ -122,6 +122,7 @@ Still stuck? [Open an issue](https://github.com/jzpgames/MMX4-3D-Plus-Releases/i
 | **X** | Special weapon |
 | **ZL** / **R** | Change weapon |
 | **START** | Pause |
+| **ZR** | Saber (Command Mission X only): press it 3 times |
 | **SELECT + START + L + R** | Quit |
 
 Change them in **Pause > Controls**.
