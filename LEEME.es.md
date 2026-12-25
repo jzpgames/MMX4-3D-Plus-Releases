@@ -109,7 +109,7 @@ Abre **Homebrew Launcher** > `mmx4` > **`x4-runtime-3d.3dsx`**.
 
 **Ocupó mucho espacio en mi PC.** Cuando termines, haz doble clic en `3 FREE SPACE - LIBERAR ESPACIO`. Tu juego no se borra.
 
-**¿Se puede jugar en español?** El menú nuevo y los diálogos nuevos sí: **Pausa > Opciones**.
+**¿Se puede jugar en español?** El menú nuevo y los diálogos nuevos sí, y vienen en español. Para cambiarlos a inglés: **Pausa > OPCIONES > IDIOMA DEL MENU**.
 
 ## Controles
 

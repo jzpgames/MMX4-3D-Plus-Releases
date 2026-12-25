@@ -109,7 +109,7 @@ Still stuck? [Open an issue](https://github.com/jzpgames/MMX4-3D-Plus-Releases/i
 
 **It used a lot of space on my PC.** When you are done, double-click `3 FREE SPACE - LIBERAR ESPACIO`. Your game is not deleted.
 
-**Is there Spanish?** Yes, for the new menu and the new dialogue: **Pause > Options**.
+**The menu is in Spanish. How do I change it to English?** Press **START**, open the **OPCIONES** page, select the first line, **IDIOMA DEL MENU: ESPANOL**, and press **A**. The new dialogue changes too, and it is remembered.
 
 ## Controls
 
