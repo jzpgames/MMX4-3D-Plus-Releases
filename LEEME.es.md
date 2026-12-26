@@ -24,7 +24,7 @@ Necesitas **las cinco cosas**:
 
 ## Paso 1. Descarga
 
-### ➡️ [Descargar MMX4-3D-PLUS-1.0.4.zip](https://github.com/jzpgames/MMX4-3D-Plus-Releases/releases/download/v1.0.4/MMX4-3D-PLUS-1.0.4.zip)
+### ➡️ [Descargar MMX4-3D-PLUS-1.0.5.zip](https://github.com/jzpgames/MMX4-3D-Plus-Releases/releases/download/v1.0.5/MMX4-3D-PLUS-1.0.5.zip)
 
 Clic derecho sobre el zip > **Extraer todo** > escribe `C:\X4` > **Extraer**.
 
@@ -42,7 +42,7 @@ Puede aparecer una de estas dos cosas. Es normal:
 | Aparece | Haz esto |
 | --- | --- |
 | Una ventana azul: *Windows protegió su PC* | **Más información** y después **Ejecutar de todas formas** |
-| Te pide activar **WSL** | Escribe **S**, pulsa Enter, acepta, **reinicia el PC** y vuelve a hacer doble clic en el archivo 1 |
+| Te pide activar **WSL** | Escribe **S**, pulsa Enter, acepta, **reinicia el PC** ("Apagar" no basta) y vuelve a hacer doble clic en el archivo 1 |
 
 Al terminar aparece una carpeta nueva: **`MY GAME - MI JUEGO`**. Ahí está tu juego.
 
@@ -94,7 +94,8 @@ Abre **Homebrew Launcher** > `mmx4` > **`x4-runtime-3d.3dsx`**.
 | *Este archivo no es el disco que usa el port* | Tu `.bin` es de otra versión o es una mala copia. Tiene que ser el disco USA en un solo archivo. |
 | *Windows no pudo iniciar WSL* | Reinicia el PC. ¿Sigue igual? Activa la **virtualización** (Intel VT-x o AMD SVM) en la BIOS. |
 | La consola no abre el enlace del QR | Los dos en la misma WiFi, deja abierta la ventana negra y permite el firewall. |
-| Se cierra al abrir | ¿Usas la 1.0.1? Su icono del menú HOME se cierra al abrir: **actualiza a la 1.0.2**. Si no, revisa que tu consola sea un modelo **New** y que estén todos los archivos de arriba en la SD. |
+| Pantalla negra de error al cerrarlo desde HOME | Era un fallo: **actualiza a la 1.0.5**. Tus partidas están a salvo. |
+| Se cierra al abrir | ¿Usas la 1.0.1? Su icono del menú HOME se cierra al abrir: **actualiza a la última versión**. Si no, revisa que tu consola sea un modelo **New** y que estén todos los archivos de arriba en la SD. |
 | Parece colgado la primera vez | Mira la barra de la pantalla de abajo: está revisando tu disco, solo una vez. En la 1.0.1 y la 1.0.2 no hay barra: espera unos 5 minutos. |
 | Va lento todo el tiempo | Hace falta una **New** 3DS / New 2DS XL real. Los emuladores y los modelos antiguos no son compatibles. El juego ya activa por sí solo la velocidad alta del procesador. |
 | El juego no encuentra el disco | El archivo debe llamarse exactamente `52-m3g-x-4.bin`. |
