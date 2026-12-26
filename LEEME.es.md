@@ -24,7 +24,7 @@ Necesitas **las cinco cosas**:
 
 ## Paso 1. Descarga
 
-### ➡️ [Descargar MMX4-3D-PLUS-1.0.6.zip](https://github.com/jzpgames/MMX4-3D-Plus-Releases/releases/download/v1.0.6/MMX4-3D-PLUS-1.0.6.zip)
+### ➡️ [Descargar MMX4-3D-PLUS-1.0.7.zip](https://github.com/jzpgames/MMX4-3D-Plus-Releases/releases/download/v1.0.7/MMX4-3D-PLUS-1.0.7.zip)
 
 Clic derecho sobre el zip > **Extraer todo** > escribe `C:\X4` > **Extraer**.
 
@@ -94,7 +94,7 @@ Abre **Homebrew Launcher** > `mmx4` > **`x4-runtime-3d.3dsx`**.
 | *Este archivo no es el disco que usa el port* | Tu `.bin` es de otra versión o es una mala copia. Tiene que ser el disco USA en un solo archivo. |
 | *Windows no pudo iniciar WSL* | Reinicia el PC. ¿Sigue igual? Activa la **virtualización** (Intel VT-x o AMD SVM) en la BIOS. |
 | La consola no abre el enlace del QR | Los dos en la misma WiFi, deja abierta la ventana negra y permite el firewall. |
-| Pantalla negra de error al cerrarlo desde HOME | Era un fallo: **actualiza a la 1.0.6**. Tus partidas están a salvo. |
+| Pantalla negra de error al cerrarlo desde HOME | Era un fallo: **actualiza a la 1.0.7**. Tus partidas están a salvo. |
 | Se cierra al abrir | ¿Usas la 1.0.1? Su icono del menú HOME se cierra al abrir: **actualiza a la última versión**. Si no, revisa que tu consola sea un modelo **New** y que estén todos los archivos de arriba en la SD. |
 | Parece colgado la primera vez | Mira la barra de la pantalla de abajo: está revisando tu disco, solo una vez. En la 1.0.1 y la 1.0.2 no hay barra: espera unos 5 minutos. |
 | Va lento todo el tiempo | Hace falta una **New** 3DS / New 2DS XL real. Los emuladores y los modelos antiguos no son compatibles. El juego ya activa por sí solo la velocidad alta del procesador. |
